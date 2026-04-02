@@ -1,0 +1,242 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: #c123dc;
+    color: white;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #4c0f58;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #c123dc;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Projets */
+.projets {
+    background: #4c0f58;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.projets:hover {
+    transform: scale(1.05);
+    background: #4c0f58;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #4c0f58;
+}
+
+.ma_photo {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #333;
+}
+
+.arduino {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.repertoire {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cisco {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.skills-section {
+    padding: 50px;
+    background: #4c0f58;
+    color: white;
+    text-align: center;
+}
+
+.skills-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.skills-category {
+    margin-bottom: 40px;
+}
+
+.skills-category h3 {
+    margin-bottom: 20px;
+    color: #c3daf0;
+}
+
+.skill {
+    margin: 15px auto;
+    width: 60%;
+    text-align: left;
+}
+
+.skill p {
+    margin-bottom: 5px;
+}
+
+.progress {
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 10px;
+    border-radius: 20px;
+    width: 0;
+    animation: load 2s forwards;
+}
+
+/* Niveaux */
+.html {
+    width: 90%;
+    background: #e34c26;
+}
+
+.css {
+    width: 85%;
+    background: #264de4;
+}
+
+.java {
+    width: 70%;
+    background: #d71135;
+}
+
+.php {
+    width: 70%;
+    background: #f89820;
+}
+
+.python {
+    width: 75%;
+    background: #306998;
+}
+
+.osi {
+    width: 80%;
+    background: #22c55e;
+}
+
+.ip {
+    width: 75%;
+    background: #06b6d4;
+}
+
+.network {
+    width: 70%;
+    background: #f43f5e;
+}
+
+/* Animation */
+@keyframes load {
+    from {
+        width: 0;
+    }
+}
+
+/* Section */
+#contact {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Formulaire */
+.form-contact {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Champs */
+.form-contact input,
+.form-contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Zone message */
+.form-contact textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Bouton */
+.form-contact button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Effet hover */
+.form-contact button:hover {
+    background-color: #555;
+}
+
+.form-contact input:focus,
+.form-contact textarea:focus {
+    border-color: #333;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}

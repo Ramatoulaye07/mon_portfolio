@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>Mon Portfolio</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="skills.html">Compétences</a>
+            <a href="projets.html">Projets</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Section présentation -->
+    <section id="about">
+        <h2>À propos de moi</h2>
+        <img src="images/toff2.jpeg" class="ma_photo">
+
+        <p>
+            Je m'appelle <strong>Ramatoulaye Diémé</strong>, étudiante en Génie Logiciel et Administration Réseau.
+            Je suis passionnée par le développement informatique, les systèmes embarqués et les réseaux.
+            Je m'intéresse particulièrement à la création de solutions technologiques innovantes et intelligentes.
+        </p>
+    </section>
+    <section class="skills-section">
+        <h2>Mes Compétences</h2>
+
+        <!-- Programmation -->
+        <div class="skills-category">
+            <h3>Programmation</h3>
+
+            <div class="skill">
+                <p>HTML</p>
+                <div class="progress">
+                    <div class="progress-bar html"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>CSS</p>
+                <div class="progress">
+                    <div class="progress-bar css"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <p>PHP</p>
+                <div class="progress">
+                    <div class="progress-bar php"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Java</p>
+                <div class="progress">
+                    <div class="progress-bar java"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Python</p>
+                <div class="progress">
+                    <div class="progress-bar python"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Réseau -->
+        <div class="skills-category">
+            <h3>Réseau</h3>
+
+            <div class="skill">
+                <p>Modèle OSI</p>
+                <div class="progress">
+                    <div class="progress-bar osi"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Adressage IP</p>
+                <div class="progress">
+                    <div class="progress-bar ip"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Configuration Réseau</p>
+                <div class="progress">
+                    <div class="progress-bar network"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section projets -->
+    <section id="projets">
+        <h2>Mes projets</h2>
+
+        <div class="projets">
+            <img src="images/arduiiinooo.jpeg" class="arduino">
+            <h3>Projet 1</h3>
+            <p>
+                Ce projet consiste à concevoir une porte intelligente automatisée à l’aide d’un Arduino.
+                Le système permet de contrôler l’ouverture et la fermeture de la porte de manière automatique.
+            </p>
+            <p><strong>Technologies :</strong> Arduino, capteurs, électronique</p>
+        </div>
+        </div>
+
+        <div class="projets">
+            <img src="images/repertoiiirree.png" class="repertoire">
+            <h3>Projet 2</h3>
+            <p>
+                Développement d’un système de gestion de contacts en langage C avec une base de données MySQL.
+                L’application permet d’ajouter, modifier, supprimer et rechercher des contacts.
+            </p>
+        </div>
+        <div class="projets">
+            <img src="images/cisco.png" class="cisco">
+            <h3>Projet 3</h3>
+            <p>
+                Topologie réseau configurée avec DHCP, DNS et VLAN permettant la communication entre plusieurs
+                équipements et l’accès à
+                Internet.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <form class="form-contact">
+            <input type="text" placeholder="Votre nom" required>
+            <input type="email" placeholder="Votre email" required>
+            <textarea placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Mon Portfolio</p>
+    </footer>
+
+</body>
+
+</html>
